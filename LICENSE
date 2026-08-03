@@ -1,0 +1,23 @@
+EDUCATIONAL USE & LIMITED SCOPE LICENSE
+
+Copyright (c) 2026 AURA Interactive Showcase.
+
+1. Educational Purpose:
+   This source code repository is shared exclusively for educational, demonstration,
+   and portfolio review purposes to showcase the interactive Outfit Showroom component
+   (3D GSAP animations, gesture swipe, and model rendering).
+
+2. Scope Restrictions & Exclusions:
+   - Redistribution, re-licensing, or commercial resale of the complete brand experience
+     or full project codebase is strictly prohibited.
+   - Payment processing, backend services, database schemas, administrative dashboards,
+     authentication logic, and internal business APIs are intentionally excluded from
+     this distribution.
+
+3. Warranty Disclaimer:
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+   INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+   PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE
+   FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+   OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+   DEALINGS IN THE SOFTWARE.
